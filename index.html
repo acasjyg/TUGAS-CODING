@@ -1,136 +1,272 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Pisang Molen - Rasa Istimewa</title>
 
-    <!-- Fav Icon>
-    <link rel="shortcut icon" href="./assets/nm.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
 
-    <!-- CSS-->
-    <link rel="stylesheet" href="./dist/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Font Awesome CDN-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
-        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
-
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800;900&family=Lora:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
-<body id="beranda">
-    <!-- Navbar-->
-    <div class="navbar">
-        <div class="container">
-            <div class="navbar-box">
-                <div class="navbar-logo">
-                    <h1>Ngoding</h1>
-                </div>
-                <ul class="menu">
-                    <li><a href="#beranda">Beranda</a></li>
-                    <li><a href="#tentang">Tentang</a></li>
-                    <li><a href="#proyek">Proyek</a></li>
-                    <li><a href="#kontak">Kontak</a></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <!-- Navbar-->
+<body>
 
-    <!-- Hero-->
-     <div class="hero">
-        <h1>Proyek Website</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
-        <a href="#tentang">Tentang</a>
-     </div>
-    <!-- Hero-->
+<main class="page">
 
-    <!-- Tentang-->
-     <div class="tentang" id="tentang">
-        <div class="container">
-            <div class="tentang-box">
-                <div class="box">
-                    <img src="./assets/images/tentang-img.jpg" alt="Tentang image">
-                </div>
-                <div class="box">
-                    <h1>Tentang Ku</h1>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                        Repellendus itaque nam ullam ipsa autem corrupti blanditiis 
-                        illo, nihil quibusdam officia accusamus provident praesentium 
-                        voluptas vitae excepturi minima obcaecati deleniti tempore?
-                    </p>
-                </div>   
-            </div>
-        </div>
-     </div>
-    <!-- Tentang-->
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="brand">RASA ISTIMEWA</div>
 
-    <!-- Proyek-->
-     <div class="proyek" id="proyek">
-        <div class="container">
-            <h1>Proyek Ku</h1>
-            <div class="proyek-box">
-                <div class="box">
-                    <img src="./assets/images/proyek1.jpg" alt="Proyek Image">
-                    <div class="desc">
-                        <h1>Website Sekolah</h1>
-                        <a href="#proyek">Lihat Website</a>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="./assets/images/proyek2.jpg" alt="Proyek Image">
-                    <div class="desc">
-                        <h1>Website Sekolah</h1>
-                        <a href="#proyek">Lihat Website</a>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="./assets/images/proyek3.jpg" alt="Proyek Image">
-                    <div class="desc">
-                        <h1>Website Sekolah</h1>
-                        <a href="#proyek">Lihat Website</a>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="./assets/images/proyek4.jpg" alt="Proyek Image">
-                    <div class="desc">
-                        <h1>Website Sekolah</h1>
-                        <a href="#proyek">Lihat Website</a>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="./assets/images/proyek5.jpg" alt="Proyek Image">
-                    <div class="desc">
-                        <h1>Website Sekolah</h1>
-                        <a href="#proyek">Lihat Website</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-     </div>
-    <!-- Proyek-->
+        <nav>
+            <a href="#varian">MENU</a>
+            <a href="#tentang">OUR STORY</a>
+        </nav>
+    </header>
 
-    <!-- Footer-->
-     <footer id="kontak">
-        <p>&copy; Copyright 2025 by <span>Ngoding Mastery.</span></p>
-        <div class="social">
-            <a href="https://api.whatsapp.com/send?phone=6289123456789">
-                <i class="fa-brands fa-whatsapp"></i>
-            </a>
-            <a href="#">
-                <i class="fa-brands fa-youtube"></i>
-            </a>
-            <a href="#">
-                <i class="fa-brands fa-instagram"></i>
-            </a>
-            <a href="#">
-                <i class="fa-brands fa-tiktok"></i>
-            </a>
+    <!-- HERO -->
+    <section class="hero">
+
+        <img class="hero-stall" src="asset/foto-1.jpg" alt="Gerobak pisang molen">
+
+        <div class="hero-copy">
+            <h1>PISANG <span>MOLEN</span></h1>
+
+            <p class="order">YUK, PESAN SEKARANG!</p>
+
+            <p class="tagline">
+                “renyah diluar, lembut didalam,<br>
+                bikin nagih setiap gigitan!”
+            </p>
         </div>
-     </footer>
-    <!-- Footer-->
+
+        <img class="hero-food" src="asset/foto-2.jpg" alt="Pisang molen dalam mangkuk">
+
+        <span class="star star-one">★</span>
+        <span class="star star-two">★</span>
+
+    </section>
+
+    <!-- VARIAN -->
+    <section class="variants" id="varian">
+
+        <div class="wave"></div>
+
+        <h2>PILIH VARIAN</h2>
+
+        <div class="variant-list">
+
+            <article>
+                <img src="asset/varian-original.jpg" alt="Pisang molen original">
+                <p>original</p>
+            </article>
+
+            <article>
+                <img src="asset/varian-coklat.jpg" alt="Pisang molen coklat">
+                <p>coklat</p>
+            </article>
+
+            <article>
+                <img src="asset/varian-pisang.jpg" alt="Pisang molen pisang">
+                <p>pisang</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section class="about" id="tentang">
+
+        <img class="about-photo" src="asset/tentang-kami.jpg" alt="Tentang kami">
+
+        <div class="about-copy">
+
+            <h2>
+                <span>—</span> Tentang kami <span>—</span>
+            </h2>
+
+            <p>
+                Pisang Molen adalah camilan khas dengan cara lezat dan tekstur renyah yang dibuat dari bahan pilihan terbaik
+            </p>
+
+            <a class="learn" href="#ulasan">
+                Pelajari Lebih Lanjut <b>›</b>
+            </a>
+
+        </div>
+
+        <ul class="features">
+    <li>
+        <span>
+            <svg viewBox="0 0 24 24" width="16" height="16"
+                fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 7h12l1 14H5L6 7Z"/>
+                <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+            </svg>
+        </span>
+        Bahan Berkualitas &amp; Higienis
+    </li>
+
+    <li>
+        <span>✓</span>
+        Rasa Lezat dan Terpercaya
+    </li>
+
+    <li>
+        <span>
+            <svg viewBox="0 0 24 24" width="16" height="16"
+                fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6h11v12H3z"/>
+                <path d="M14 10h4l3 4v4h-7z"/>
+                <circle cx="7.5" cy="18" r="1.5"/>
+                <circle cx="17.5" cy="18" r="1.5"/>
+            </svg>
+        </span>
+        Pengiriman Cepat Dan Aman
+    </li>
+</ul>
+
+    </section>
+
+    <!-- ULASAN -->
+    <section class="reviews" id="ulasan">
+
+        <h2>
+            <span>—</span> Apa Kata Pelanggan? <span>—</span>
+        </h2>
+
+        <div class="review-grid">
+
+            <article class="review-card">
+
+                <div class="review-name">Liyya</div>
+                <div class="stars">★★★★★</div>
+
+                <img src="asset/livya.jpg" alt="livya">
+
+                <p>
+                    Rasa pisang nya manis, kulit molen nya renyah dan gurihnya pas cocok dimakan kapan saja dan dimana saja
+                </p>
+
+            </article>
+
+            <article class="review-card">
+
+                <div class="review-name">Zara</div>
+                <div class="stars">★★★★★</div>
+
+                <img src="asset/zara.jpg" alt="foto Zara">
+
+                <p>
+                    Packingnya rapih banget, pisangnya lembut dan manis. Rasanya enak, bikin nagih
+                </p>
+
+            </article>
+
+            <article class="review-card review-center">
+
+                <div class="review-name">Sinta</div>
+                <div class="stars">★★★★★</div>
+
+                <img src="asset/sinta.jpg" alt="foto Sinta">
+
+                <p>
+                    Molen coklatnya enak banget, coklatnya kumer, pisangnya manis lembut. Kulitnya renyah
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <!-- SOCIAL MEDIA -->
+        <div class="socials">
+
+            <!-- Twitter -->
+            <a href="#" aria-label="Twitter">
+                <svg viewBox="0 0 24 24">
+                    <path d="M22 5.9c-.7.3-1.5.5-2.3.6a4 4 0 0 0 1.8-2.2 8 8 0 0 1-2.6 1 4 4 0 0 0-6.9 3.7A11.4 11.4 0 0 1 3.7 4.7a4 4 0 0 0 1.2 5.4c-.6 0-1.2-.2-1.8-.5v.1a4 4 0 0 0 3.2 3.9c-.6.2-1.2.2-1.8.1a4 4 0 0 0 3.7 2.8A8 8 0 0 1 2 18.2a11.3 11.3 0 0 0 17.4-9.5v-.5A8 8 0 0 0 22 5.9Z"/>
+                </svg>
+            </a>
+
+            <!-- YouTube -->
+            <a href="#" aria-label="YouTube">
+                <svg viewBox="0 0 24 24">
+                    <rect x="2" y="4" width="20" height="16" rx="4"/>
+                    <path class="cut" d="m10 8 6 4-6 4z"/>
+                </svg>
+            </a>
+
+            <!-- Instagram -->
+            <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.8" r="1" class="dot"/>
+                </svg>
+            </a>
+
+            <!-- Facebook -->
+            <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24">
+                    <path d="M14 21v-8h3l.5-3H14V8c0-.9.3-1.5 1.6-1.5h2V3.8c-.4-.1-1.5-.2-2.8-.2-2.8 0-4.7 1.7-4.7 4.9V10H7v3h3.1v8z"/>
+                </svg>
+            </a>
+
+            <!-- Telepon -->
+            <a href="tel:" aria-label="Telepon">
+                <svg viewBox="0 0 24 24">
+                    <path d="M6.6 2.8 9.5 6l-1.8 2.3a15 15 0 0 0 8 8l2.3-1.8 3.2 2.9-.9 3.2c-.2.7-.9 1.1-1.6 1C9.5 18.2 5.8 14.5 2.5 5.3c-.2-.7.3-1.4 1-1.6z"/>
+                </svg>
+            </a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+        <div class="help">
+
+            <strong>Butuh Bantuan?</strong>
+
+            <a href="tel:">
+
+                <svg class="headset-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 13v-2a9 9 0 0 1 18 0v2"/>
+                    <rect x="3" y="12" width="4" height="7" rx="1.5"/>
+                    <rect x="17" y="12" width="4" height="7" rx="1.5"/>
+                    <path d="M17 19a5 5 0 0 1-5 3h-1"/>
+                </svg>
+
+                Customer Service →
+
+            </a>
+
+        </div>
+
+        <!-- KOMPLAIN -->
+        <div class="complaint">
+
+            <strong>Punya Keluhan?</strong>
+
+            <a href="mailto:">
+                <span class="chat-icon">💬</span> From Komplain →
+            </a>
+
+        </div>
+
+        <div class="banana">🍌</div>
+
+    </footer>
+
+</main>
+
 </body>
-
 </html>
